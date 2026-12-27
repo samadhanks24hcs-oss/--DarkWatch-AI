@@ -1,0 +1,6 @@
+{
+  "name": "DarkWatch AI",
+  "description": "Defensive dark web threat intelligence, NLP classification, vulnerability monitoring, and security analytics platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
